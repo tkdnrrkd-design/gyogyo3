@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박주연 신문사설 아카이브</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="archive-container">
+        <!-- Masthead -->
+        <header class="masthead">
+            <div class="masthead-meta">
+                <span class="date">EST. 2024</span>
+                <span class="weather">SEOUL, KOREA</span>
+                <span class="price">ARCHIVE VOL. 1</span>
+            </div>
+            <h1 class="newspaper-title">박주연 신문사설 검색하기</h1>
+            <div class="masthead-line"></div>
+            <p class="edition-info">THE OFFICIAL NEWSPAPER ARCHIVE & DIGITAL LIBRARY</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Sidebar / Navigation -->
+            <aside class="sidebar">
+                <div class="section-title">
+                    <span>SEARCH INDEX</span>
+                </div>
+                <nav class="archive-nav">
+                    <button class="nav-item active" data-target="all-search">
+                        <span class="idx-num">01</span> 전체 키워드
+                    </button>
+                    <button class="nav-item" data-target="author-search">
+                        <span class="idx-num">02</span> 작성자 검색
+                    </button>
+                    <button class="nav-item" data-target="title-search">
+                        <span class="idx-num">03</span> 제목 검색
+                    </button>
+                    <button class="nav-item" data-target="background-search">
+                        <span class="idx-num">04</span> 배경 검색
+                    </button>
+                    <button class="nav-item" data-target="fact-search">
+                        <span class="idx-num">05</span> 사실 검색
+                    </button>
+                </nav>
+
+                <div class="daily-quote">
+                    <h4>TODAY'S QUOTE</h4>
+                    <p>"기록되지 않은 역사는 기억되지 않는다."</p>
+                </div>
+            </aside>
+
+            <!-- Main Search Area -->
+            <section class="search-section">
+
+                <!-- 1. All Keyword Search -->
+                <div id="all-search" class="archive-panel active">
+                    <div class="panel-header">
+                        <h2>General Search</h2>
+                        <span class="stamp">PUBLIC RECORD</span>
+                    </div>
+                    <p class="instruction">전체 신문 데이터베이스에서 관련 키워드를 검색합니다.</p>
+                    <div class="search-box long-box">
+                        <input type="text" id="input-all" placeholder="검색어를 입력하세요...">
+                        <button class="btn-search">검색(SEARCH)</button>
+                    </div>
+                </div>
+
+                <!-- 2. Author Search -->
+                <div id="author-search" class="archive-panel">
+                    <div class="panel-header">
+                        <h2>Author Index</h2>
+                        <span class="stamp">CONFIDENTIAL</span>
+                    </div>
+                    <p class="instruction">특정 기자가 작성한 사설 및 기사를 조회합니다.</p>
+                    <div class="search-box">
+                        <input type="text" id="input-author" placeholder="기자명 입력...">
+                        <button class="btn-search">조회(FIND)</button>
+                    </div>
+                </div>
+
+                <!-- 3. Title Search -->
+                <div id="title-search" class="archive-panel">
+                    <div class="panel-header">
+                        <h2>Headline Archive</h2>
+                    </div>
+                    <p class="instruction">헤드라인 및 기사 제목을 기준으로 문서를 찾습니다.</p>
+                    <div class="search-box">
+                        <input type="text" id="input-title" placeholder="제목 키워드...">
+                        <button class="btn-search">찾기(LOCATE)</button>
+                    </div>
+                </div>
+
+                <!-- 4. Background Search -->
+                <div id="background-search" class="archive-panel">
+                    <div class="panel-header">
+                        <h2>Context & Background</h2>
+                    </div>
+                    <p class="instruction">사건의 배경 및 상황 정보를 검색합니다.</p>
+                    <div class="search-box">
+                        <input type="text" id="input-background" placeholder="배경 키워드...">
+                        <button class="btn-search">분석(ANALYZE)</button>
+                    </div>
+                </div>
+
+                <!-- 5. Fact Search -->
+                <div id="fact-search" class="archive-panel">
+                    <div class="panel-header">
+                        <h2>Fact Checker</h2>
+                        <span class="stamp">VERIFIED</span>
+                    </div>
+                    <p class="instruction">기사 내 포함된 실제 사실 관계를 확인합니다.</p>
+                    <div class="search-box">
+                        <input type="text" id="input-fact" placeholder="사실 관련 내용...">
+                        <button class="btn-search">검증(VERIFY)</button>
+                    </div>
+                </div>
+
+                <!-- Results Display -->
+                <div id="results-area" class="results-sheet hidden">
+                    <div class="sheet-header">
+                        <h3>SEARCH RESULTS</h3>
+                        <span class="date-stamp" id="current-date"></span>
+                    </div>
+                    <div class="sheet-content">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="archive-footer">
+            <p>&copy; 2024 Park Jooyeon Newspaper Archive. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
